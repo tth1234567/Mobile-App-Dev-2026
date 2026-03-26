@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/abyss_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="数据存储中枢"
+            android:textColor="@color/bio_cyan"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/trench_blue"
+            android:orientation="vertical"
+            android:padding="15dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="任务1: SharedPreferences (轻量级键值对)"
+                android:textColor="@color/coral_pink"
+                android:textSize="16sp"
+                android:layout_marginBottom="10dp"/>
+
+            <EditText
+                android:id="@+id/et_sp_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="输入需要保存的秘钥"
+                android:textColorHint="@color/water_text"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/bio_cyan"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+                <Button
+                    android:id="@+id/btn_sp_save"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/bio_cyan"
+                    android:textColor="@color/abyss_bg"
+                    android:text="保存配置" />
+                <Button
+                    android:id="@+id/btn_sp_read"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/abyss_bg"
+                    android:textColor="@color/bio_cyan"
+                    android:text="读取配置" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/tv_sp_result"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/bio_cyan"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/trench_blue"
+            android:orientation="vertical"
+            android:padding="15dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="任务2: Internal File (内部存储文件)"
+                android:textColor="@color/coral_pink"
+                android:textSize="16sp"
+                android:layout_marginBottom="10dp"/>
+
+            <EditText
+                android:id="@+id/et_file_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="输入文件内容"
+                android:textColorHint="@color/water_text"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/bio_cyan"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+                <Button
+                    android:id="@+id/btn_file_save"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/bio_cyan"
+                    android:textColor="@color/abyss_bg"
+                    android:text="写入文件" />
+                <Button
+                    android:id="@+id/btn_file_read"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/abyss_bg"
+                    android:textColor="@color/bio_cyan"
+                    android:text="读取文件" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/tv_file_result"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/bio_cyan"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/trench_blue"
+            android:orientation="vertical"
+            android:padding="15dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="任务3: Resource File (读取 Raw 资源)"
+                android:textColor="@color/coral_pink"
+                android:textSize="16sp"
+                android:layout_marginBottom="10dp"/>
+
+            <Button
+                android:id="@+id/btn_raw_read"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/bio_cyan"
+                android:textColor="@color/abyss_bg"
+                android:text="读取 res/raw 静态文件" />
+
+            <TextView
+                android:id="@+id/tv_raw_result"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/bio_cyan"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/trench_blue"
+            android:orientation="vertical"
+            android:padding="15dp"
+            android:layout_marginBottom="40dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="任务4: SQLite Database (关系型数据库)"
+                android:textColor="@color/coral_pink"
+                android:textSize="16sp"
+                android:layout_marginBottom="10dp"/>
+
+            <EditText
+                android:id="@+id/et_db_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="输入探测器代号"
+                android:textColorHint="@color/water_text"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/bio_cyan"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+                <Button
+                    android:id="@+id/btn_db_insert"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/bio_cyan"
+                    android:textColor="@color/abyss_bg"
+                    android:text="插入记录" />
+                <Button
+                    android:id="@+id/btn_db_query"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/abyss_bg"
+                    android:textColor="@color/bio_cyan"
+                    android:text="查询全部" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_db_result"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/bio_cyan"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

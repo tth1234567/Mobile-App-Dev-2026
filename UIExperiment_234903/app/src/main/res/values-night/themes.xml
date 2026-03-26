@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.UIExperiment_234903" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <item name="colorPrimary">#455A64</item>
+        <item name="colorPrimaryDark">#263238</item>
+        <item name="colorAccent">#FF9800</item>
+    </style>
+    <style name="Theme.UIExperiment_234903" parent="Base.Theme.UIExperiment_234903" />
+</resources>

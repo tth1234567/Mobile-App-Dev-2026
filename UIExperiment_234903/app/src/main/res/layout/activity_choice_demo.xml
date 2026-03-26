@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="24dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="当前阶段（单选）：" android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+    <RadioGroup android:id="@+id/rg_stage" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="24dp">
+        <RadioButton android:id="@+id/rb_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="大三核心期" />
+        <RadioButton android:id="@+id/rb_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="大四冲刺期" android:layout_marginStart="20dp"/>
+    </RadioGroup>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="日常涉猎（多选）：" android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+    <CheckBox android:id="@+id/cb_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="深度学习 (DETR / CBAM)" />
+    <CheckBox android:id="@+id/cb_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="计算机设计 / iCAN 竞赛" />
+    <CheckBox android:id="@+id/cb_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="《饥荒联机版》休闲" />
+    <Button android:id="@+id/btn_sub" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="保存配置" android:layout_marginTop="30dp" android:backgroundTint="#FF9800"/>
+</LinearLayout>

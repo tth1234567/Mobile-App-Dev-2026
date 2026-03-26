@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <RadioGroup android:id="@+id/rg_tabs" android:layout_width="match_parent" android:layout_height="55dp" android:orientation="horizontal" android:background="#CFD8DC">
+        <RadioButton android:id="@+id/t_1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:button="@null" android:gravity="center" android:text="线性" android:checked="true" android:textStyle="bold"/>
+        <RadioButton android:id="@+id/t_2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:button="@null" android:gravity="center" android:text="相对" android:textStyle="bold"/>
+        <RadioButton android:id="@+id/t_3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:button="@null" android:gravity="center" android:text="绝对" android:textStyle="bold"/>
+    </RadioGroup>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/tab1" /> <include layout="@layout/tab2" /> <include layout="@layout/tab3" />
+    </FrameLayout>
+</LinearLayout>

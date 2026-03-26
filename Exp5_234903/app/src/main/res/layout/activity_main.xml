@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/oat_bg"
+    android:gravity="center"
+    android:padding="30dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="后台随机数生成器"
+        android:textColor="@color/matcha_green"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/tv_random_number"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="#E8F0E8"
+        android:gravity="center"
+        android:text="等待服务启动..."
+        android:textColor="@color/forest_text"
+        android:textSize="32sp"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btn_start_service"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:backgroundTint="@color/matcha_green"
+        android:text="启动服务"
+        android:textColor="@color/white"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btn_stop_service"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:backgroundTint="@color/terracotta"
+        android:text="停止服务与线程"
+        android:textColor="@color/white" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#D3E0D3"
+        android:layout_marginVertical="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="计算器 (Bind + IPC 测试)"
+        android:textColor="@color/matcha_green"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/et_num1"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:hint="输入数字A"
+            android:inputType="number"
+            android:backgroundTint="@color/matcha_green"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+"
+            android:textSize="24sp"
+            android:layout_marginHorizontal="10dp"/>
+
+        <EditText
+            android:id="@+id/et_num2"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:hint="输入数字B"
+            android:inputType="number"
+            android:backgroundTint="@color/matcha_green"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_local_math"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#A8D0E6"
+        android:text="本地服务计算 "
+        android:textColor="@color/forest_text" />
+
+    <Button
+        android:id="@+id/btn_remote_math"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#F8B195"
+        android:text="跨进程AIDL计算"
+        android:textColor="@color/forest_text" />
+
+</LinearLayout>
+

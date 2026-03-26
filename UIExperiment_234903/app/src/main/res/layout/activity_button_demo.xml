@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center" android:padding="16dp">
+    <Button android:id="@+id/my_normal_button" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="启动主程序" android:layout_marginBottom="40dp" android:backgroundTint="#FF9800"/>
+    <ImageButton android:id="@+id/my_image_button" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:src="@mipmap/ic_launcher_round" android:background="#00000000" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点击上方图标测试" android:layout_marginTop="8dp"/>
+</LinearLayout>

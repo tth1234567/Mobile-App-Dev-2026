@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    android:background="#ECEFF1"> <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+    android:text="移动开发实验三 · 导航台" android:textSize="22sp" android:textStyle="bold"
+    android:textColor="#263238" android:layout_marginBottom="25dp"/>
+
+    <Button android:id="@+id/btn_t1" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="01. 基础按钮交互" android:backgroundTint="#607D8B" android:layout_marginBottom="6dp"/>
+
+    <Button android:id="@+id/btn_t2" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="02. 单选与多选" android:backgroundTint="#607D8B" android:layout_marginBottom="6dp"/>
+
+    <Button android:id="@+id/btn_t3" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="03. 下拉菜单" android:backgroundTint="#607D8B" android:layout_marginBottom="6dp"/>
+
+    <Button android:id="@+id/btn_t4" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="04. 列表视图" android:backgroundTint="#607D8B" android:layout_marginBottom="6dp"/>
+
+    <Button android:id="@+id/btn_t5" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="05. 三大经典布局" android:backgroundTint="#607D8B" android:layout_marginBottom="6dp"/>
+
+    <Button android:id="@+id/btn_t6" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="06. 上下文菜单" android:backgroundTint="#607D8B"/>
+
+</LinearLayout>

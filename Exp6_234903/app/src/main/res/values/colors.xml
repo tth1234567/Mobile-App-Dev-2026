@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="abyss_bg">#0B132B</color> <color name="bio_cyan">#47E5BC</color> <color name="coral_pink">#F26487</color> <color name="trench_blue">#1C2541</color> <color name="water_text">#A8B2C1</color> </resources>
